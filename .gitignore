@@ -1,0 +1,16 @@
+# SOA content — NEVER commit (copyright Society of Actuaries)
+pdfs/
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / IDE / tooling
+.DS_Store
+.idea/
+.claude/settings.local.json
+
+# Pipeline artifacts
+categories_review.csv
